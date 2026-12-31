@@ -2,6 +2,10 @@
 
 A self-contained zkML demo that cryptographically proves a neural network classified a **private** input correctly, while the verifier never sees that input.
 
+![Terminal output of python zkml_demo.py: the eight EZKL steps report OK and the verification result is True](docs/screenshots/zkml-demo-cli.png)
+
+A full run of `python zkml_demo.py` from a clone of this repository.
+
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.12-EE4C2C?logo=pytorch&logoColor=white)
 ![EZKL](https://img.shields.io/badge/EZKL-23.0.5-6E40C9)
